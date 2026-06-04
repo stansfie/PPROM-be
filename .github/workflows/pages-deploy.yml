@@ -1,0 +1,17 @@
+name: Deploy to GitHub Pages
+
+# Builds are triggered from the private PPROM_audit repository.
+# This workflow is intentionally disabled — running it here would fail
+# because the data files (src/data/) are not stored in this public repo.
+on:
+  workflow_dispatch:
+
+jobs:
+  notice:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build not available here
+        run: |
+          echo "Deploys are managed from the private PPROM_audit repo."
+          echo "Run the 'Deploy to GitHub Pages' workflow there instead."
+          exit 1

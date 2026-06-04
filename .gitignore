@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+# Data is injected at build time from the private PPROM_audit repo — never commit here
+src/data/
